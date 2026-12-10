@@ -2,5 +2,17 @@
   "permissions": {
     "defaultMode": "default"
   },
+  "enabledPlugins": {
+    "diagram-design@diagram-design": true
+  },
+  "extraKnownMarketplaces": {
+    "diagram-design": {
+      "source": {
+        "source": "github",
+        "repo": "cathrynlavery/diagram-design"
+      },
+      "autoUpdate": true
+    }
+  },
   "idleCompaction": false
 }
