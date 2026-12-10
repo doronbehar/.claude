@@ -19,5 +19,6 @@ plugins/marketplaces/
 settings.local.json
 # I sync my skills by myself
 skills/synced
+skills/.trash
 # Not sure why claude is using this:
 shell-snapshots/
