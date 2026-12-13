@@ -16,6 +16,7 @@ history.jsonl
 # just add skills when I need to.
 plugins/known_marketplaces.json
 plugins/marketplaces/
+plugins/installed_plugins.json
 settings.local.json
 # I sync my skills by myself
 skills/synced
