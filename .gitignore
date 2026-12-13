@@ -22,3 +22,11 @@ skills/synced
 skills/.trash
 # Not sure why claude is using this:
 shell-snapshots/
+
+daemon.lock
+daemon.log
+daemon.status.json
+daemon/
+jobs/
+plugins/plugin-catalog-cache.json
+plugins/.last_inuse_sweep
